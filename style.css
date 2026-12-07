@@ -249,11 +249,9 @@ table.ref tr.mine td:first-child { box-shadow: inset 4px 0 0 var(--vert); font-w
 .lightbox .lb-cap { text-align: center; color: var(--muted); font-size: .92rem; margin-top: 10px; }
 .lb-close { position: absolute; top: 10px; right: 12px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--bleu); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
 
-/* logos établissements */
-.logos { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
-.logos img { height: 84px; width: auto; }
-.logos img.geii { height: 72px; }
-.logos-strip { margin-top: 20px; padding: 20px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-.logos-strip p { color: var(--muted); font-weight: 600; }
-footer .logos img { height: 40px; }
-footer .logos img.geii { height: 34px; }
+/* logos établissements, en petit dans la barre du haut */
+.brand-wrap { display: flex; align-items: center; gap: 14px; }
+.nav-logos { display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid var(--line); }
+.nav-logos img { height: 30px; width: auto; }
+.nav-logos img.geii { height: 24px; }
+@media (max-width: 900px) { .brand-wrap { justify-content: center; } }
