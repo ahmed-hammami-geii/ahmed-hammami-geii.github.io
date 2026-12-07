@@ -16,8 +16,8 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; font-size: 17px; }
-body { font-family: var(--font); color: var(--text); background: var(--bg); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+html { scroll-behavior: smooth; font-size: 17px; overflow-x: clip; }
+body { overflow-x: clip; font-family: var(--font); color: var(--text); background: var(--bg); line-height: 1.7; -webkit-font-smoothing: antialiased; }
 /* halos très doux derrière le verre */
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
@@ -255,3 +255,18 @@ table.ref tr.mine td:first-child { box-shadow: inset 4px 0 0 var(--vert); font-w
 .nav-logos img { height: 30px; width: auto; }
 .nav-logos img.geii { height: 24px; }
 @media (max-width: 900px) { .brand-wrap { justify-content: center; } }
+
+/* illustration en fond, seulement derrière la première partie de l'accueil */
+.hero { position: relative; isolation: isolate; }
+.hero::before {
+  content: ""; position: absolute; z-index: -1;
+  inset: 0 -8vw -40px;
+  background: url("img/hero.jpg") center 60% / cover no-repeat;
+  opacity: .32;
+  /* bords qui s'estompent progressivement */
+  -webkit-mask-image: radial-gradient(ellipse 70% 75% at 50% 50%, #000 40%, transparent 78%);
+          mask-image: radial-gradient(ellipse 70% 75% at 50% 50%, #000 40%, transparent 78%);
+  pointer-events: none;
+}
+/* voile de verre derrière le texte pour rester lisible sur l'illustration */
+.hero > div { background: rgba(255,255,255,.45); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); padding: 28px 32px; border-radius: 24px; border: 1px solid rgba(255,255,255,.8); }
