@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets · Ahmed HAMMAMI</title>
+<meta name="description" content="Projets d'Ahmed HAMMAMI en BUT GEII : SAÉ, travaux pratiques et projet en entreprise chez Enedis.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap">
+  <nav class="nav glass" aria-label="Navigation principale">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Ahmed HAMMAMI</a>
+    <ul>
+      <li><a class="tab" href="index.html">Qui suis-je</a></li>
+      <li><a class="tab" href="parcours.html">Parcours</a></li>
+      <li><a class="tab" href="alternance.html">Alternance</a></li>
+      <li><a class="tab" href="projets.html" aria-current="page">Projets</a></li>
+      <li><a class="tab" href="developpement.html">Développement</a></li>
+      <li><a class="tab" href="docs/CV_Ahmed_HAMMAMI.pdf" target="_blank" rel="noopener">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="page-head">
+    <span class="eyebrow">Projets</span>
+    <h1>Mes réalisations</h1>
+    <p class="lead">Les SAÉ, travaux pratiques et projets en entreprise réalisés depuis mon entrée au BUT GEII. Cliquez sur un projet pour lire sa fiche détaillée.</p>
+
+    <div class="filters" role="group" aria-label="Filtrer les projets">
+      <button type="button" data-filter="all" aria-pressed="true">Tous</button>
+      <button type="button" data-filter="but2" aria-pressed="false">BUT 2</button>
+      <button type="button" data-filter="but1" aria-pressed="false">BUT 1</button>
+      <button type="button" data-filter="entreprise" aria-pressed="false">Entreprise</button>
+    </div>
+
+    <div class="p-grid" id="grid">
+      <a class="p-card glass" href="#shield" data-cat="but2">
+        <div class="thumb"><img src="img/shield-3d.jpg" alt="" loading="lazy"></div>
+        <div class="body"><p class="ctx">SAÉ S3 · BUT 2</p><h3>Carte de commande moteur DC par bus CAN</h3><p>Conception, fabrication et procédure de test d'un shield pour NUCLEO-F303RE.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#omt" data-cat="entreprise">
+        <div class="thumb"><span class="ph">HTA</span></div>
+        <div class="body"><p class="ctx">Enedis · Alternance</p><h3>Renouvellement d'un OMT</h3><p>Pilotage du remplacement d'un organe de manœuvre télécommandé sur le réseau HTA.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#reseaux" data-cat="but2">
+        <div class="thumb"><span class="ph">IP / OSI</span></div>
+        <div class="body"><p class="ctx">TP S3 · BUT 2</p><h3>Réseaux informatiques</h3><p>Adressage IPv4, masques, découpage en sous-réseaux et modèle OSI.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#robot" data-cat="but1">
+        <div class="thumb"><img src="img/robot-3d.jpg" alt="" loading="lazy"></div>
+        <div class="body"><p class="ctx">SAÉ S2 · BUT 1</p><h3>Robot suiveur de ligne analogique</h3><p>Étude, schéma, routage KiCad et réalisation d'une commande analogique.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#malaxeur" data-cat="but1">
+        <div class="thumb"><span class="ph">Automatisme</span></div>
+        <div class="body"><p class="ctx">SAÉ S2 · BUT 1</p><h3>Malaxeur torréfacteur</h3><p>Cycle automatique en 8 phases et plan de test fonction par fonction.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#cablage" data-cat="but1">
+        <div class="thumb"><span class="ph">Câblage</span></div>
+        <div class="body"><p class="ctx">SAÉ S1 · BUT 1</p><h3>Câblage domestique</h3><p>Câblage d'une installation et cahier de recette en trois étapes.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#nfc" data-cat="but1">
+        <div class="thumb"><span class="ph">NF C 15-100</span></div>
+        <div class="body"><p class="ctx">Ressource énergie · BUT 1</p><h3>Schéma et conformité d'un tableau</h3><p>Relevé d'un tableau réel, schéma multifilaire et analyse de conformité.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#batterie" data-cat="but1">
+        <div class="thumb"><span class="ph">Batterie</span></div>
+        <div class="body"><p class="ctx">S1 · BUT 1</p><h3>Testeur de batterie</h3><p>Conception avec adaptation de tension et protection contre l'inversion de polarité.</p><span class="more">Voir la fiche</span></div>
+      </a>
+      <a class="p-card glass" href="#de" data-cat="but1">
+        <div class="thumb"><span class="ph">1 – 6</span></div>
+        <div class="body"><p class="ctx">S1 · BUT 1</p><h3>Dé électronique</h3><p>Horloge, comptage modulo 6 et affichage 7 segments.</p><span class="more">Voir la fiche</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FICHES ===================== -->
+
+  <article class="p-detail glass" id="shield">
+    <div class="head">
+      <div><p class="ctx">SAÉ S3 · BUT 2 · septembre 2026 – en cours</p><h2>Carte de commande moteur DC pilotée par bus CAN</h2></div>
+      <span class="status wip">En cours</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Contexte</h3>
+        <p class="muted">SAÉ commune de BUT 2 : concevoir, fabriquer et tester le prototype d'une carte au format « shield », branchée sur une carte NUCLEO-F303RE.</p>
+        <h3>Cahier des charges</h3>
+        <ul class="list muted">
+          <li>Piloter un moteur à courant continu dans les deux sens, de 6,8 V à 12,6 V</li>
+          <li>Courant moteur : 1,5 A en continu, 3 A en crête, avec limitation</li>
+          <li>Mesure du courant moteur moyen et de la tension d'alimentation</li>
+          <li>Protection contre l'inversion de polarité</li>
+          <li>Interface bus CAN et sauvegarde des réglages même hors tension</li>
+          <li>LED d'alimentation, de bon fonctionnement et de sens de rotation</li>
+        </ul>
+        <h3>Ce que nous avons réalisé</h3>
+        <p class="muted">En binôme avec Thibaut Nicolas : analyse fonctionnelle, choix des composants (pont en H DRV8251A, transceiver CAN TCAN3414, EEPROM 24AA01, amplificateur MCP6L02), schéma et routage sous KiCad, puis fabrication et soudure de la carte.</p>
+        <h3>La procédure de test</h3>
+        <p class="muted">Nous avons rédigé la procédure de test (livrable L4). Elle vérifie chaque fonction de la carte, de FP1 à FP9, dans un ordre qui protège le matériel : inspection visuelle, continuité hors tension, tests sans programme, puis tests avec programme. Chaque test donne une valeur attendue calculée et un verdict.</p>
+        <div class="gallery">
+          <figure><img src="img/shield-can.jpg" alt="Photo de la carte fabriquée" loading="lazy"><figcaption>La carte fabriquée</figcaption></figure>
+          <figure><img src="img/shield-3d.jpg" alt="Rendu 3D du circuit imprimé sous KiCad" loading="lazy"><figcaption>Rendu 3D KiCad</figcaption></figure>
+          <figure><a href="img/shield-schema.svg" target="_blank" rel="noopener"><img src="img/shield-schema.svg" alt="Schéma électrique de la carte" loading="lazy"></a><figcaption>Schéma électrique (cliquer pour agrandir)</figcaption></figure>
+        </div>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Livrables</p><ul><li>L1 · Analyse fonctionnelle</li><li>L2 · Dossier de fabrication et fichiers CAO</li><li>L3 · Carte soudée et testée</li><li>L4 · Procédure de test</li><li>L5 · Rapport de test</li></ul></div>
+        <div class="side-box"><p class="sub">Outils</p><div class="chips"><span class="chip">KiCad</span><span class="chip">NUCLEO-F303RE</span><span class="chip">Oscilloscope</span><span class="chip">Multimètre</span><span class="chip">Tera Term</span></div></div>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">AC21.01</span><span class="chip ac">AC22.01</span><span class="chip ac">AC22.02</span></div></div>
+        <div class="side-box"><p class="sub">Documents</p><ul><li><a href="docs/Procedure_test_shield_CAN.docx">Procédure de test (L4)</a></li></ul></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="omt">
+    <div class="head">
+      <div><p class="ctx">Enedis · Agence Travaux Réseaux · 2026 – en cours</p><h2>Renouvellement d'un organe de manœuvre télécommandé</h2></div>
+      <span class="status wip">En cours</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Contexte</h3>
+        <p class="muted">L'OMT d'un poste d'Aix-en-Provence présentait des pannes récurrentes qui rendaient sa télécommande peu fiable. Enedis a décidé de le renouveler, ainsi que le matériel associé et des câbles souterrains anciens à papier imprégné.</p>
+        <h3>Pourquoi c'est important</h3>
+        <p class="muted">Un OMT permet d'ouvrir et de fermer à distance un interrupteur du réseau HTA. En cas d'incident, on isole le tronçon en défaut et on réalimente les clients rapidement. Un OMT fiable, c'est des coupures plus courtes.</p>
+        <h3>Mon rôle</h3>
+        <p class="muted">On m'a confié le pilotage de l'affaire : analyse des dossiers techniques, visites terrain, analyse des risques, coordination des prestataires et suivi des travaux jusqu'à la mise en exploitation.</p>
+        <p style="margin-top:14px"><a href="alternance.html#omt">Lire la présentation complète dans l'onglet Alternance</a></p>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Enjeux</p><ul><li>Fiabilité du réseau</li><li>Durée des coupures</li><li>Continuité d'alimentation</li><li>Sécurité, coûts et délais</li></ul></div>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">Vérifier</span><span class="chip ac">Maintenir</span><span class="chip ac">Installer</span></div></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="reseaux">
+    <div class="head">
+      <div><p class="ctx">Travaux pratiques · S3 · septembre 2026</p><h2>Réseaux informatiques</h2></div>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Objectif</h3>
+        <p class="muted">Comprendre comment les équipements communiquent sur un réseau, une base utile pour les réseaux industriels et la télécommande des équipements.</p>
+        <h3>Ce que j'ai travaillé</h3>
+        <ul class="list muted">
+          <li>Adresses IPv4, masques de sous-réseau et notation CIDR</li>
+          <li>Calcul du nombre d'hôtes d'un réseau (2<sup>n</sup> – 2) et découpage en sous-réseaux</li>
+          <li>Adresses réseau, de diffusion, privées et publiques</li>
+          <li>Adresses MAC : unicast, broadcast et multicast</li>
+          <li>Modèle OSI en 7 couches et rôle des protocoles (DNS, ARP)</li>
+        </ul>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Notions</p><div class="chips"><span class="chip">IPv4</span><span class="chip">CIDR</span><span class="chip">Sous-réseaux</span><span class="chip">MAC</span><span class="chip">OSI</span></div></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="robot">
+    <div class="head">
+      <div><p class="ctx">SAÉ S2 · BUT 1 · janvier – mars 2026</p><h2>Robot suiveur de ligne à commande analogique</h2></div>
+      <span class="status ok">Terminé</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Contexte</h3>
+        <p class="muted">Projet de la compétence Concevoir, réalisé en binôme avec Thibaut Nicolas sur 7 séances. Le robot doit suivre une ligne au sol sans microcontrôleur, uniquement avec de l'électronique analogique.</p>
+        <h3>Étude fonctionnelle</h3>
+        <ul class="list muted">
+          <li><strong>Détection de ligne</strong> : capteurs optiques OPB704</li>
+          <li><strong>Génération d'un signal triangle</strong> : montage à trigger de Schmitt (LM324)</li>
+          <li><strong>Comparaison et commande PWM</strong> : le signal capteur est comparé au triangle</li>
+          <li><strong>Interface de puissance</strong> : MOSFET BS170 en commande tout ou rien</li>
+        </ul>
+        <h3>Réalisation</h3>
+        <p class="muted">Dimensionnement des composants, schéma et routage du circuit imprimé sous KiCad, puis soudure et montage des composants.</p>
+        <div class="gallery">
+          <figure><img src="img/robot-3d.jpg" alt="Rendu 3D du circuit imprimé du robot sous KiCad" loading="lazy"><figcaption>Rendu 3D KiCad</figcaption></figure>
+          <figure><a href="img/robot-schema.svg" target="_blank" rel="noopener"><img src="img/robot-schema.svg" alt="Schéma électrique du robot" loading="lazy"></a><figcaption>Schéma électrique (cliquer pour agrandir)</figcaption></figure>
+        </div>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Outils</p><div class="chips"><span class="chip">KiCad</span><span class="chip">Simulation</span><span class="chip">Soudure</span></div></div>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">AC11.01</span><span class="chip ac">AC11.02</span><span class="chip ac">AC11.03</span><span class="chip ac">AC12.01</span></div></div>
+        <div class="side-box"><p class="sub">Documents</p><ul><li><a href="docs/Rapport_robot_suiveur.pdf">Rapport de projet</a></li></ul></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="malaxeur">
+    <div class="head">
+      <div><p class="ctx">SAÉ S2 · BUT 1 · mai 2026</p><h2>Malaxeur torréfacteur</h2></div>
+      <span class="status ok">Terminé</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Le système</h3>
+        <p class="muted">Un malaxeur entraîné par un variateur de vitesse doit exécuter automatiquement un cycle de torréfaction, lancé depuis un bouton virtuel sur un écran d'exploitation.</p>
+        <h3>Le cycle en 8 phases</h3>
+        <p class="muted">Attente du départ cycle, montée en vitesse jusqu'à 20 Hz en 10 s, palier de 5 s, ralentissement à 10 Hz, nouveau palier, arrêt progressif jusqu'à 3 Hz, recherche de la position de la pale, puis arrêt.</p>
+        <h3>Sécurités</h3>
+        <p class="muted">Le cycle ne démarre que si le malaxeur est en marche, le carter en place, l'arrêt d'urgence inactif et la position maintenance désactivée. Tout défaut arrête le cycle.</p>
+        <h3>Notre travail</h3>
+        <p class="muted">En binôme avec Thibaut Nicolas, nous avons proposé un essai pour chaque fonction et consigné les résultats. Par exemple : défauts provoqués pendant un cycle, puis vérification que le cycle repart bien du début.</p>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Outils</p><div class="chips"><span class="chip">Automate</span><span class="chip">Variateur</span><span class="chip">Écran d'exploitation</span></div></div>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">AC12.01</span><span class="chip ac">AC12.02</span></div></div>
+        <div class="side-box"><p class="sub">Documents</p><ul><li><a href="docs/Cahier_recette_malaxeur_S2.docx">Cahier de recette</a></li></ul></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="cablage">
+    <div class="head">
+      <div><p class="ctx">SAÉ S1 · BUT 1 · décembre 2025 – janvier 2026</p><h2>Câblage domestique</h2></div>
+      <span class="status ok">Terminé</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Objectif</h3>
+        <p class="muted">Câbler une installation électrique domestique et vérifier son bon fonctionnement avant de la livrer.</p>
+        <h3>Le cahier de recette</h3>
+        <p class="muted">Rédigé en binôme avec Thibaut Nicolas, il consigne tous les tests effectués :</p>
+        <ul class="list muted">
+          <li><strong>Recette 1</strong> : note de calcul et justification du dimensionnement</li>
+          <li><strong>Recette 2</strong> : contrôle visuel, règles de l'art, serrage des bornes</li>
+          <li><strong>Recette 3</strong> : fonctionnement global de l'installation</li>
+        </ul>
+        <p class="muted">Le schéma multifilaire de l'installation a été saisi sous QElectroTech.</p>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Outils</p><div class="chips"><span class="chip">QElectroTech</span><span class="chip">Multimètre</span></div></div>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">AC12.01</span><span class="chip ac">AC12.03</span></div></div>
+        <div class="side-box"><p class="sub">Documents</p><ul><li><a href="docs/Cahier_recette_cablage_S1.pdf">Cahier de recette</a></li></ul></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="nfc">
+    <div class="head">
+      <div><p class="ctx">Ressource énergie · BUT 1</p><h2>Schéma et conformité d'un tableau électrique</h2></div>
+      <span class="status ok">Terminé</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Objectif</h3>
+        <p class="muted">Relever le tableau de répartition d'un logement réel, en faire le schéma multifilaire renseigné, puis juger sa conformité à la norme NF C 15-100.</p>
+        <h3>Ma conclusion</h3>
+        <p class="muted">L'installation n'est pas conforme en l'état : le tableau ne comporte qu'un seul interrupteur différentiel 30 mA, alors que la norme en impose au moins deux, dont un de type A. Il manque aussi des circuits spécialisés pour les gros appareils.</p>
+        <p class="muted">Points respectés : deux circuits d'éclairage, four et plaque sur des disjoncteurs dédiés, plaque en 32 A avec une section de 6 mm².</p>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Outils</p><div class="chips"><span class="chip">QElectroTech</span><span class="chip">NF C 15-100</span></div></div>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">AC12.02</span><span class="chip ac">AC12.03</span></div></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="batterie">
+    <div class="head">
+      <div><p class="ctx">S1 · BUT 1 · septembre – novembre 2025</p><h2>Testeur de batterie</h2></div>
+      <span class="status ok">Terminé</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Ce que j'ai fait</h3>
+        <ul class="list muted">
+          <li>Concevoir un système à partir d'un cahier des charges</li>
+          <li>Adapter une tension</li>
+          <li>Protéger le montage contre les inversions de polarité</li>
+          <li>Mettre en place une stratégie de maintenance</li>
+          <li>Rédiger les fiches de mesures, le dossier de fabrication et la nomenclature</li>
+        </ul>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">AC11.02</span><span class="chip ac">AC11.03</span><span class="chip ac">AC12.01</span></div></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+
+  <article class="p-detail glass" id="de">
+    <div class="head">
+      <div><p class="ctx">S1 · BUT 1 · novembre – décembre 2025</p><h2>Dé électronique</h2></div>
+      <span class="status ok">Terminé</span>
+    </div>
+    <div class="layout">
+      <div>
+        <h3>Le principe</h3>
+        <p class="muted">Un dé alimenté par trois piles de 1,5 V qui affiche une valeur aléatoire entre 1 et 6.</p>
+        <ul class="list muted">
+          <li>Commande manuelle pour valider le compteur</li>
+          <li>Génération d'un signal d'horloge</li>
+          <li>Comptage modulo 6 pour obtenir la valeur</li>
+          <li>Décodage et affichage sur afficheur 7 segments et LED</li>
+          <li>Vérification du fonctionnement global</li>
+        </ul>
+      </div>
+      <aside>
+        <div class="side-box"><p class="sub">Compétences</p><div class="chips"><span class="chip ac">AC11.02</span><span class="chip ac">AC12.02</span></div></div>
+      </aside>
+    </div>
+    <a class="back" href="#grid">Retour aux projets</a>
+  </article>
+</main>
+
+<footer class="wrap glass">
+  <span>© 2026 Ahmed HAMMAMI · Portfolio BUT GEII</span>
+  <span><a href="parcours.html">Parcours</a> · <a href="alternance.html">Alternance</a> · <a href="projets.html">Projets</a> · <a href="developpement.html">Développement</a></span>
+</footer>
+
+<script>
+  const btns = document.querySelectorAll('.filters button');
+  btns.forEach(b => b.addEventListener('click', () => {
+    btns.forEach(x => x.setAttribute('aria-pressed', x === b));
+    document.querySelectorAll('.p-card').forEach(c => c.hidden = b.dataset.filter !== 'all' && c.dataset.cat !== b.dataset.filter);
+  }));
+</script>
+</body>
+</html>

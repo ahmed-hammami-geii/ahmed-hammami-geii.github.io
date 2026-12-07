@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Développement · Compétence Vérifier · Ahmed HAMMAMI</title>
+<meta name="description" content="Compétence Vérifier du BUT GEII niveau 2 : projet, apprentissages critiques, preuves et autocritique.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap">
+  <nav class="nav glass" aria-label="Navigation principale">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Ahmed HAMMAMI</a>
+    <ul>
+      <li><a class="tab" href="index.html">Qui suis-je</a></li>
+      <li><a class="tab" href="parcours.html">Parcours</a></li>
+      <li><a class="tab" href="alternance.html">Alternance</a></li>
+      <li><a class="tab" href="projets.html">Projets</a></li>
+      <li><a class="tab" href="developpement.html" aria-current="page">Développement</a></li>
+      <li><a class="tab" href="docs/CV_Ahmed_HAMMAMI.pdf" target="_blank" rel="noopener">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- 1. LA COMPÉTENCE -->
+  <section style="padding-top:56px">
+    <div class="comp-head glass reveal">
+      <div class="big-num" aria-hidden="true">C2</div>
+      <div>
+        <span class="eyebrow">Compétence choisie · BUT 2</span>
+        <h1 style="font-size:clamp(2rem,4.5vw,2.9rem)">Vérifier la partie GEII d'un système</h1>
+        <p class="lead" style="margin-top:10px">Niveau 2 : <strong>mettre en place un protocole de tests pour valider le fonctionnement d'un système.</strong></p>
+        <nav class="toc" aria-label="Sommaire de la page">
+          <a href="#pourquoi">1. Pourquoi ce choix</a>
+          <a href="#projet">2. Le projet</a>
+          <a href="#ac2201">3. AC22.01</a>
+          <a href="#ac2202">4. AC22.02</a>
+          <a href="#omt">5. Projet en entreprise</a>
+          <a href="#autres">6. Projets de BUT 1</a>
+          <a href="#bilan">7. Bilan</a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. POURQUOI -->
+  <section id="pourquoi">
+    <div class="section-head">
+      <span class="eyebrow">1 · Pourquoi ce choix</span>
+      <h2>Une compétence que je pratique partout</h2>
+      <p>Avant de livrer ou de mettre en service un système, il faut prouver qu'il fonctionne. C'est le fil rouge de mon parcours.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card glass reveal">
+        <h3>En BUT 1</h3>
+        <p class="muted">J'appliquais des procédures d'essais écrites par d'autres : cahier de recette du câblage, plan de test du malaxeur.</p>
+      </div>
+      <div class="card glass reveal">
+        <h3>En BUT 2</h3>
+        <p class="muted">Sur la SAÉ S3, nous avons conçu nous-mêmes, en binôme, la procédure de test complète d'une carte électronique.</p>
+      </div>
+      <div class="card glass reveal">
+        <h3>En alternance</h3>
+        <p class="muted">Chez Enedis, je suis des travaux jusqu'à la mise en exploitation, qui exige que l'ouvrage soit contrôlé.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PROJET PHARE -->
+  <section id="projet">
+    <div class="section-head">
+      <span class="eyebrow">2 · Le projet</span>
+      <h2>Carte de commande moteur DC pilotée par bus CAN</h2>
+      <p>SAÉ S3, en binôme avec Thibaut Nicolas (parcours EME). Le projet que je présente pour montrer la compétence. <a href="projets.html#shield">Fiche complète</a></p>
+    </div>
+    <article class="project glass reveal">
+      <div class="project-media">
+        <img src="img/shield-can.jpg" alt="Carte de commande moteur réalisée en SAÉ S3 : circuit imprimé vert avec pont en H, transceiver CAN, LED et borniers" loading="lazy">
+      </div>
+      <div class="project-body">
+        <p class="ctx">SAÉ S3 · Automne 2026</p>
+        <h3>Le besoin</h3>
+        <p class="muted">Concevoir, fabriquer et tester une carte qui se branche sur une NUCLEO-F303RE pour piloter un moteur à courant continu dans les deux sens, de 6,8 V à 12,6 V et jusqu'à 1,5 A en continu.</p>
+        <ul class="list muted">
+          <li>Pont en H DRV8251A avec limitation du courant</li>
+          <li>Communication par bus CAN (TCAN3414)</li>
+          <li>Réglages sauvegardés en EEPROM (24AA01)</li>
+          <li>Protection contre l'inversion de polarité</li>
+        </ul>
+        <h3>Mon rôle</h3>
+        <p class="muted">Nous avons rédigé en binôme la <strong>procédure de test</strong> (livrable L4) : elle vérifie chaque fonction de la carte, de FP1 à FP9.</p>
+        <div class="chips" style="margin-top:16px"><span class="chip ac">AC22.01</span><span class="chip ac">AC22.02</span><span class="chip">KiCad</span><span class="chip">Oscilloscope</span><span class="chip">Bus CAN</span></div>
+      </div>
+    </article>
+
+    <div class="card glass reveal" style="margin-top:20px">
+      <h3>La démarche de test, étape par étape</h3>
+      <p class="muted">Chaque étape ne commence que si la précédente est validée, pour protéger la carte NUCLEO et l'alimentation.</p>
+      <ol class="flow">
+        <li><strong>Inspection visuelle</strong><br><span class="muted">Composants présents, dans le bon sens, bien soudés.</span></li>
+        <li><strong>Continuité hors tension</strong><br><span class="muted">Recherche de courts-circuits au multimètre.</span></li>
+        <li><strong>Tests sans programme</strong><br><span class="muted">Polarité, mesure de tension, LED d'alimentation.</span></li>
+        <li><strong>Tests avec programme</strong><br><span class="muted">Moteur, courant, limitation, mémoire, trames CAN.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. AC22.01 -->
+  <section>
+    <div class="section-head">
+      <span class="eyebrow">Apprentissages critiques</span>
+      <h2>Mes preuves et mon autocritique</h2>
+    </div>
+
+    <article class="ac-block glass reveal" id="ac2201">
+      <div class="ac-top">
+        <div>
+          <p class="ac-code">3 · AC22.01</p>
+          <h3>Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système</h3>
+        </div>
+        <span class="status ok">Acquis</span>
+      </div>
+      <div class="cols">
+        <div>
+          <p class="sub">Preuves</p>
+          <ul class="proofs">
+            <li><strong>Procédure de test de la carte CAN.</strong> Pour chaque fonction : un banc de test, une condition de validation et un verdict « conforme » ou « non conforme ».<br><a href="docs/Procedure_test_shield_CAN.docx">Ouvrir la procédure</a></li>
+            <li><strong>Valeurs attendues calculées avant de mesurer.</strong> Par exemple 2,01 V attendus sur l'entrée de mesure pour 10 V d'alimentation, ou 8 µs par bit sur le bus CAN.</li>
+            <li><strong>Plan de test du malaxeur</strong> (SAÉ S2) : un essai par fonction, dont les sécurités et les 8 phases du cycle.<br><a href="docs/Cahier_recette_malaxeur_S2.docx">Ouvrir le cahier de recette</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="sub">Autocritique</p>
+          <div class="critique">
+            <p><strong>Point fort :</strong> en cas d'échec, chaque test indique si le défaut vient du matériel ou du programme. On évite ainsi de chercher au hasard.</p>
+            <p><strong>À améliorer :</strong> certaines valeurs attendues reposent sur une donnée de la documentation que nous n'avions pas encore vérifiée, et je n'ai pas fixé de tolérance pour chaque mesure.</p>
+            <p><strong>Prochaine étape :</strong> donner une tolérance chiffrée (par exemple ± 5 %) à chaque test.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5. AC22.02 -->
+    <article class="ac-block glass reveal" id="ac2202">
+      <div class="ac-top">
+        <div>
+          <p class="ac-code">4 · AC22.02</p>
+          <h3>Certifier le fonctionnement d'un nouvel équipement industriel</h3>
+        </div>
+        <span class="status wip">En cours d'acquisition</span>
+      </div>
+      <div class="cols">
+        <div>
+          <p class="sub">Preuves</p>
+          <ul class="proofs">
+            <li><strong>Cahier de recette du câblage domestique</strong> (SAÉ S1) : calculs, contrôle visuel, serrage des bornes, puis essai global.<br><a href="docs/Cahier_recette_cablage_S1.pdf">Ouvrir le cahier de recette</a></li>
+            <li><strong>Contrôle de conformité NF C 15-100</strong> d'un tableau électrique réel : non conforme, car un seul interrupteur différentiel 30 mA alors que la norme en demande au moins deux.</li>
+            <li><strong>Banc de test en entreprise</strong> chez ITECA SOCADEI : validation des capteurs avant expédition.</li>
+          </ul>
+        </div>
+        <div>
+          <p class="sub">Autocritique</p>
+          <div class="critique">
+            <p><strong>Où j'en suis :</strong> je sais conclure sur la conformité d'un système à partir d'une norme et d'essais, mais je n'ai pas encore validé seul un équipement neuf.</p>
+            <p><strong>Ce qui manque :</strong> le rapport de test de la carte CAN, avec les mesures réelles comparées aux valeurs attendues.</p>
+            <p><strong>Objectif S4 :</strong> finir ce rapport et suivre les essais de mise en service de l'OMT chez Enedis.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 6. PROJET ENTREPRISE -->
+  <section id="omt">
+    <div class="section-head">
+      <span class="eyebrow">5 · Projet en entreprise</span>
+      <h2>Renouvellement d'un organe de manœuvre télécommandé</h2>
+      <p>Enedis · Agence Travaux Réseaux · réseau HTA d'Aix-en-Provence · en cours</p>
+    </div>
+    <div class="grid-2">
+      <article class="card glass reveal">
+        <h3>Le contexte</h3>
+        <p class="muted">Un OMT permet d'ouvrir et de fermer à distance un interrupteur du réseau HTA. En cas d'incident, on isole le tronçon en défaut et on réalimente les clients sans se déplacer.</p>
+        <p class="muted">L'OMT d'un poste d'Aix-en-Provence tombait régulièrement en panne. Enedis a décidé de le remplacer, ainsi que des câbles souterrains anciens à papier imprégné.</p>
+      </article>
+      <article class="card glass accent reveal">
+        <h3>Mon rôle et le lien avec la compétence</h3>
+        <p class="muted">Je pilote l'affaire : dossiers techniques, visites terrain, analyse des risques, coordination des prestataires, suivi des travaux.</p>
+        <p class="muted">La mise en exploitation exige de vérifier que l'équipement fonctionne, y compris sa télécommande. C'est là que je compléterai mes preuves pour l'<strong>AC22.02</strong> au S4.</p>
+        <div class="chips" style="margin-top:14px"><span class="chip ac">AC22.02</span><span class="chip">Réseau HTA</span><span class="chip">Continuité d'alimentation</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 7. AUTRES PROJETS -->
+  <section id="autres">
+    <div class="section-head">
+      <span class="eyebrow">6 · Projets de BUT 1</span>
+      <h2>Les bases du niveau 1</h2>
+    </div>
+    <div class="grid-3">
+      <article class="mini glass reveal">
+        <p class="ctx">SAÉ S1 · 2025</p>
+        <h3><a href="projets.html#cablage" style="color:inherit;text-decoration:none">Câblage domestique</a></h3>
+        <p>Câblage d'une installation, schéma sous QElectroTech et cahier de recette en trois étapes.</p>
+        <div class="chips"><span class="chip ac">AC12.01</span><span class="chip">NF C 15-100</span></div>
+      </article>
+      <article class="mini glass reveal">
+        <p class="ctx">S1 · 2025</p>
+        <h3><a href="projets.html#batterie" style="color:inherit;text-decoration:none">Testeur de batterie</a></h3>
+        <p>Adaptation de tension, protection contre l'inversion de polarité, fiches de mesures et dossier de fabrication.</p>
+        <div class="chips"><span class="chip ac">AC11.02</span><span class="chip ac">AC12.01</span></div>
+      </article>
+      <article class="mini glass reveal">
+        <p class="ctx">S1 · 2025</p>
+        <h3><a href="projets.html#de" style="color:inherit;text-decoration:none">Dé électronique</a></h3>
+        <p>Horloge, comptage de 1 à 6 et affichage sur afficheur 7 segments, puis vérification du fonctionnement.</p>
+        <div class="chips"><span class="chip ac">AC11.02</span><span class="chip ac">AC12.02</span></div>
+      </article>
+      <article class="mini glass reveal">
+        <p class="ctx">SAÉ S2 · 2026</p>
+        <h3><a href="projets.html#robot" style="color:inherit;text-decoration:none">Robot suiveur de ligne</a></h3>
+        <p>Commande analogique : capteur de ligne, signal PWM et commande des moteurs par transistor. Routage KiCad et soudure.</p>
+        <div class="chips"><span class="chip ac">AC11.01</span><span class="chip ac">AC12.01</span></div>
+        <p style="margin:14px 0 0;flex:0"><a href="docs/Rapport_robot_suiveur.pdf"><strong style="color:inherit">Lire le rapport</strong></a></p>
+      </article>
+      <article class="mini glass reveal">
+        <p class="ctx">SAÉ S2 · 2026</p>
+        <h3><a href="projets.html#malaxeur" style="color:inherit;text-decoration:none">Malaxeur torréfacteur</a></h3>
+        <p>Cycle automatique en 8 phases avec variateur de vitesse, écran d'exploitation et gestion des sécurités.</p>
+        <div class="chips"><span class="chip ac">AC12.01</span><span class="chip ac">AC12.02</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 8. BILAN -->
+  <section id="bilan">
+    <div class="card glass reveal">
+      <span class="eyebrow">7 · Bilan</span>
+      <h2 style="margin-bottom:20px">Où j'en suis</h2>
+      <div class="meter"><span>Niveau 1</span><span class="bar"><i style="width:100%"></i></span><span>Acquis</span></div>
+      <div class="meter"><span>AC22.01</span><span class="bar"><i style="width:80%"></i></span><span>Acquis</span></div>
+      <div class="meter"><span>AC22.02</span><span class="bar"><i style="width:50%"></i></span><span>En cours</span></div>
+      <p class="muted" style="margin-top:16px">Je sais construire un protocole de tests cohérent. Au S4, je veux passer de la procédure à la validation réelle : mesures, tolérances justifiées et décision de conformité argumentée, à l'IUT comme chez Enedis.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap glass">
+  <span>© 2026 Ahmed HAMMAMI · Portfolio BUT GEII</span>
+  <span><a href="parcours.html">Parcours</a> · <a href="alternance.html">Alternance</a> · <a href="projets.html">Projets</a> · <a href="developpement.html">Développement</a></span>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { threshold: .1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
