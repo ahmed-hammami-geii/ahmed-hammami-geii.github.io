@@ -240,3 +240,20 @@ table.ref tr.mine td:first-child { box-shadow: inset 4px 0 0 var(--vert); font-w
 .flow.five { grid-template-columns: repeat(5, 1fr); }
 @media (max-width: 900px) { .flow.five { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .flow.five { grid-template-columns: 1fr; } }
+
+/* pop-up photo */
+.gallery img, .project-media img, .zoomable { cursor: zoom-in; }
+.lightbox { margin: auto; max-width: min(1100px, 94vw); max-height: 92vh; padding: 16px; border: 0; border-radius: 20px; background: #fff; box-shadow: 0 30px 80px rgba(0,0,20,.35); overflow: hidden; }
+.lightbox::backdrop { background: rgba(10,16,48,.6); backdrop-filter: blur(6px); }
+.lightbox img { max-width: 100%; max-height: calc(92vh - 90px); margin: 0 auto; object-fit: contain; border-radius: 12px; }
+.lightbox .lb-cap { text-align: center; color: var(--muted); font-size: .92rem; margin-top: 10px; }
+.lb-close { position: absolute; top: 10px; right: 12px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--bleu); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* logos établissements */
+.logos { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.logos img { height: 84px; width: auto; }
+.logos img.geii { height: 72px; }
+.logos-strip { margin-top: 20px; padding: 20px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.logos-strip p { color: var(--muted); font-weight: 600; }
+footer .logos img { height: 40px; }
+footer .logos img.geii { height: 34px; }

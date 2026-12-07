@@ -250,14 +250,11 @@
 </main>
 
 <footer class="wrap glass">
+  <span class="logos"><img src="img/logo-um-iut.png" alt="Université de Montpellier et IUT de Montpellier-Sète"><img class="geii" src="img/logo-geii.svg" alt="Département GEII"></span>
   <span>© 2026 Ahmed HAMMAMI · Portfolio BUT GEII</span>
   <span><a href="parcours.html">Parcours</a> · <a href="alternance.html">Alternance</a> · <a href="projets.html">Projets</a> · <a href="developpement.html">Développement</a></span>
 </footer>
 
-<script>
-  document.documentElement.classList.add('js');
-  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { threshold: .1 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
+<script src="site.js"></script>
 </body>
 </html>

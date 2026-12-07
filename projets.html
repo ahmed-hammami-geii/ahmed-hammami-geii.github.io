@@ -104,7 +104,7 @@
         <div class="gallery">
           <figure><img src="img/shield-can.jpg" alt="Photo de la carte fabriquée" loading="lazy"><figcaption>La carte fabriquée</figcaption></figure>
           <figure><img src="img/shield-3d.jpg" alt="Rendu 3D du circuit imprimé sous KiCad" loading="lazy"><figcaption>Rendu 3D KiCad</figcaption></figure>
-          <figure><a href="img/shield-schema.svg" target="_blank" rel="noopener"><img src="img/shield-schema.svg" alt="Schéma électrique de la carte" loading="lazy"></a><figcaption>Schéma électrique (cliquer pour agrandir)</figcaption></figure>
+          <figure><img src="img/shield-schema.svg" alt="Schéma électrique de la carte" loading="lazy"><figcaption>Schéma électrique </figcaption></figure>
         </div>
       </div>
       <aside>
@@ -184,7 +184,7 @@
         <p class="muted">Dimensionnement des composants, schéma et routage du circuit imprimé sous KiCad, puis soudure et montage des composants.</p>
         <div class="gallery">
           <figure><img src="img/robot-3d.jpg" alt="Rendu 3D du circuit imprimé du robot sous KiCad" loading="lazy"><figcaption>Rendu 3D KiCad</figcaption></figure>
-          <figure><a href="img/robot-schema.svg" target="_blank" rel="noopener"><img src="img/robot-schema.svg" alt="Schéma électrique du robot" loading="lazy"></a><figcaption>Schéma électrique (cliquer pour agrandir)</figcaption></figure>
+          <figure><img src="img/robot-schema.svg" alt="Schéma électrique du robot" loading="lazy"><figcaption>Schéma électrique </figcaption></figure>
         </div>
       </div>
       <aside>
@@ -318,6 +318,7 @@
 </main>
 
 <footer class="wrap glass">
+  <span class="logos"><img src="img/logo-um-iut.png" alt="Université de Montpellier et IUT de Montpellier-Sète"><img class="geii" src="img/logo-geii.svg" alt="Département GEII"></span>
   <span>© 2026 Ahmed HAMMAMI · Portfolio BUT GEII</span>
   <span><a href="parcours.html">Parcours</a> · <a href="alternance.html">Alternance</a> · <a href="projets.html">Projets</a> · <a href="developpement.html">Développement</a></span>
 </footer>
@@ -329,5 +330,6 @@
     document.querySelectorAll('.p-card').forEach(c => c.hidden = b.dataset.filter !== 'all' && c.dataset.cat !== b.dataset.filter);
   }));
 </script>
+<script src="site.js"></script>
 </body>
 </html>
